@@ -1,2 +1,20 @@
-Portia Seater Developer Log
+5/3: Group meeting. Constructed our formal project proposal and ironed out the details as to what the theme of our game would be. After much discussion of different story lines and objectives, I nailed down the idea of playing off the "naked at school" nightmare. We all agreed it would be a humorous and original/niche game.
 
+5/6-8: I worked on some storyboarding and different design ideas for dealing with layouts and scrolling vs. displaying the entire map. Did some research on the style and type of game we decided on to help get ideas of some standard design implementations.
+
+5/8-9: Successfully installed SDL after a long period of trial and error. Built a toy game implementation by walking through some of 'Lazy Foo' Productions' SDL game building tutorials on Charlie's recommendation. This helped to clarify for me how some of our code would be structured.
+
+5/10: Begin work on drawing and animating NPC characters using an online program called Piskel. I made a few test characters to experiment with the editor and did research on common ways to design 8-bit characters.
+
+5/11: Group meeting.
+
+5/14: Sketched some more level design ideas adding in details such as power-ups and mapping out potential paths of NPC's.
+
+5/13-15: I spent a lot of time over this weekend deciding on my general character template and then reproducing that for the various NPC's I created. I ran into trouble getting the right and left animations moving in a continuous and smooth walking pattern, particularly when switching from characters with pants to characters with bare legs.
+
+5/16: Begun building levels using the same Piskel editor I used for NPC creation. Created a preliminary small level as a test.
+
+5/17: Made more progress on main player character, which has taken up much more time because of the need for extra details in body shape and movement (as there are no clothes that give leeway to create a blockier silhouette).
+
+5/18: Today in class we discussed the grading scheme and the need to have consistent revisions on our GitHub documentation rather than storing logs and other documentation elsewhere. So starting now, we'll begin migrating our documentation onto our wiki. 
+      Group Meeting: We had a longer meeting today where we reassessed the work remaining and made sure everything was assigned to someone specific.
