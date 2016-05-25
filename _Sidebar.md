@@ -2,6 +2,7 @@
 [Project Concept](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Project-Concept)  
 [Intended Use](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Intended-Use)   
 [Concept of Operations](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Concept-of-Operations)    
+[Software Requirements](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Software-Requirements)  
 [Initial Mockup](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Initial-Mockup)  
 [Developer Logs](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Developer-Logs)   
     * [Charlie Quinn](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Charlie-Quinn-Developer-Log)   
