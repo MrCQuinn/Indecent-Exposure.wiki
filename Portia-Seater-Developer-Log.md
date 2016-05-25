@@ -18,3 +18,9 @@
 
 5/18: Today in class we discussed the grading scheme and the need to have consistent revisions on our GitHub documentation rather than storing logs and other documentation elsewhere. So starting now, we'll begin migrating our documentation onto our wiki. 
       Group Meeting: We had a longer meeting today where we reassessed the work remaining and made sure everything was assigned to someone specific.
+Completed main character animation.
+
+5/19: Began work on constructing layout in the Piskel editor from design ideas I had worked on. I create a layout template from which I will be able to build any subsequent layers. The was the brunt of the design work for the walls, as I found it difficult to portray the perspective correctly. The layout I create has a majority of the corners and doorway angles we will need.
+
+5/20-22: Continued work on the level layouts, and experiment with different arrangements from my mock-ups. Begin working on items class for use with potential power-ups and clothing items and run into initial problems with the item displaying.
+
