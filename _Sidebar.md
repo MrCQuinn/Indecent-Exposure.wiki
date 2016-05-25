@@ -10,3 +10,4 @@
     * [Alex Brandenfels](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Alex-Brandenfels-Developer-Log)   
 [Meeting Notes](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Meeting-Notes)    
 [Team Source Force](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Team-Source-Force)   
+[Concept of Operations](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Concept-of-Operations)  
