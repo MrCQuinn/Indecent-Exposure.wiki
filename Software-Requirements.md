@@ -43,22 +43,21 @@ o	Winning screen for when player beats level.
 ######3. Behavioral Requirements  
 ######3.1 System Inputs and Outputs  
 3.1.1 Inputs  
-Keystrokes:  
-Space Bar: Allows user to begin game-play  
-Q: Allows user to quit game and close window  
-P: Allows user to pause game play  
-Up: Allows user to move character towards the top of the game screen  
-Down: Allows user to move character towards the bottom of the game screen  
-Left: Allows user to move character towards the left of the game screen  
-Right: Allows user to move character towards the right of the game screen  
+_Space Bar_: Allows user to begin game-play  
+_Q_: Allows user to quit game and close window  
+_P_: Allows user to pause game play  
+_Up_: Allows user to move character towards the top of the game screen  
+_Down_: Allows user to move character towards the bottom of the game screen  
+_Left_: Allows user to move character towards the left of the game screen  
+_Right_: Allows user to move character towards the right of the game screen  
   
 ######3.1.2 Outputs  
-Main game screen: Updates each frame with new status of NPC and main player animation, as well as any collison detection with characters, walls, or items.   
-Character Movement: Updated each frame to reflect the user directional input.  
-Pause Screen: Appears in place of main game window when game is in a paused state to signify state to user.  
-Winning Screen: Appears in place of main game window when user has beaten the level to signify the game is over.  
-Game time: Appears in upper corner of main game window and is refreshed each frame to reflect the total game play time for that level.  
-Times Seen: Appears in upper corner of main game window and is refreshed each frame to reflect the total number of times the player has been “seen” so far in current game play.  
+_Main game screen_: Updates each frame with new status of NPC and main player animation, as well as any collison detection with characters, walls, or items.   
+_Character Movement_: Updated each frame to reflect the user directional input.  
+_Pause Screen_: Appears in place of main game window when game is in a paused state to signify state to user.  
+_Winning Screen_: Appears in place of main game window when user has beaten the level to signify the game is over.  
+_Game time_: Appears in upper corner of main game window and is refreshed each frame to reflect the total game play time for that level.  
+_Times Seen_: Appears in upper corner of main game window and is refreshed each frame to reflect the total number of times the player has been “seen” so far in current game play.  
   
 ######3.2 Detailed Output Behavior  
 Use Case Models  
