@@ -1,7 +1,7 @@
 ###Meeting Notes
 
 ####Meeting:   
-Discussion of necessary NPC’s that need to be designed,created, and animated.   
+Discussion of necessary NPC’s that need to be designed, created, and animated.   
 Other art must also be created for level design and layout.   
 Will this take place indoors, outdoors, or both?  
 If indoor:  
