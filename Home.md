@@ -5,11 +5,14 @@ Please select a page from the side bar or table of contents.
 •	[Home](https://github.com/MrCQuinn/Indecent-Exposure/wiki)  
 The current page.  
     
-•	[Project Concept](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Project-Concept)  
-Details about the project such as Risks and Mitigation, and Team Roles  
+•	[User Installation Instructions](https://github.com/MrCQuinn/Indecent-Exposure/wiki/User-Installation-Instructions)  
+Installation process and short explanation of game play  
    
 •	[Concept of Operations](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Concept-of-Operations)  
 An overview of the premise of our project and our motivation in creating it  
+  
+•	[Project Concept](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Project-Concept)  
+Details about the project such as Risks and Mitigation, and Team Roles  
    
 •	[Software Requirements](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Software-Requirements)  
 Includes use-cases, expected project input and output, and other requirements  
