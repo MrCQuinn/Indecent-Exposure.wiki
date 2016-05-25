@@ -1,5 +1,6 @@
 ## Welcome to the Indecent-Exposure wiki!     
-        
+Please select a page from the side bar or table of contents.   
+            
 ####Table of Contents      
 •	[Home](https://github.com/MrCQuinn/Indecent-Exposure/wiki)  
 The current page.  
