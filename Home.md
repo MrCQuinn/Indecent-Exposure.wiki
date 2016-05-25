@@ -6,16 +6,21 @@ The current page.
     
 •	[Project Concept](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Project-Concept)  
 Details about the project such as Risks and Mitigation, and Team Roles  
+   
 •	[Concept of Operations](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Concept-of-Operations)  
 An overview of the premise of our project and our motivation in creating it  
+   
 •	[Milestone Goals](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Milestone-Goals)   
 •	[Initial Mockup](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Initial-Mockup)  
 •	[Developer Logs](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Developer-Logs)   
+   
 Individuals development logs  
      o	    [Charlie Quinn](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Charlie-Quinn-Developer-Log)  
      o	    [Portia Seater](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Portia-Seater-Developer-Log)  
      o	    [Alex Brandenfels](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Alex-Brandenfels-Developer-Log)     
+   
 •	[Meeting Notes](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Meeting-Notes)    
 Brief records of the subject matter discussed in team meetings  
+   
 •	[Team Source Force](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Team-Source-Force)
 Team biographies and overview  
