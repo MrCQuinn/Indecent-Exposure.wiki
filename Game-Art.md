@@ -19,7 +19,7 @@ Artist: Portia Seater
 ![](https://github.com/MrCQuinn/Indecent-Exposure/blob/master/NPCs/b_student_left.png)
 ![](https://github.com/MrCQuinn/Indecent-Exposure/blob/master/NPCs/b_student_right.png)
   
-####Principle NPC:  
+####Principal NPC:  
 Artist: Portia Seater  
 ![](https://github.com/MrCQuinn/Indecent-Exposure/blob/master/NPCs/principle.png)
 ![](https://github.com/MrCQuinn/Indecent-Exposure/blob/master/NPCs/principle_back.png)
