@@ -11,9 +11,6 @@ Details about the project such as Risks and Mitigation, and Team Roles
 •	[Concept of Operations](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Concept-of-Operations)  
 An overview of the premise of our project and our motivation in creating it  
    
-•	[Milestone Goals](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Milestone-Goals)   
-•	[Initial Mockup](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Initial-Mockup)  
-   
 •	[Developer Logs](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Developer-Logs)   
 Individuals development logs  
      o	    [Charlie Quinn](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Charlie-Quinn-Developer-Log)  
