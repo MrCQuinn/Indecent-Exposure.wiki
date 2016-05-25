@@ -27,6 +27,7 @@ Individuals development logs
 Brief records of the subject matter discussed in team meetings  
   
 •	[Game Art](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Game-Art)  
+Images of the art we created and used in the game
      
 •	[Team Source Force](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Team-Source-Force)   
 Team biographies and overview  
