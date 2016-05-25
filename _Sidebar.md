@@ -1,6 +1,6 @@
 [Home](https://github.com/MrCQuinn/Indecent-Exposure/wiki)   
 [Project Concept](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Project-Concept)  
-[Intended Use](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Intended-Use)   
+[User Installation Instructions](https://github.com/MrCQuinn/Indecent-Exposure/wiki/User-Installation-Instructions)   
 [Concept of Operations](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Concept-of-Operations)    
 [Software Requirements](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Software-Requirements)  
 [Initial Mockup](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Initial-Mockup)  
