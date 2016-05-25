@@ -12,8 +12,8 @@ An overview of the premise of our project and our motivation in creating it
    
 •	[Milestone Goals](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Milestone-Goals)   
 •	[Initial Mockup](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Initial-Mockup)  
-•	[Developer Logs](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Developer-Logs)   
    
+•	[Developer Logs](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Developer-Logs)   
 Individuals development logs  
      o	    [Charlie Quinn](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Charlie-Quinn-Developer-Log)  
      o	    [Portia Seater](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Portia-Seater-Developer-Log)  
