@@ -20,7 +20,7 @@ This document serves as an overview of the technical specifications of the proje
 7. References  
 8. Appendices  
   
-######2. Concept of Operations  
+#####2. Concept of Operations  
 This game will provide our users with their daily dose of the absurd. The premise of the game plays off the idea of being trapped in a nightmare in which you’re completely naked.    
 Game play starts with the user entering their dream world and realizing they are completely without clothing. The goal is to avoid being seen by peers and colleagues while searching for items of your clothing in a multilevel map of a high school. We plan on building three levels of the game, which correspond to the three floors of the school. Your character will follow a fairly linear path and use objects such as desks to hide behind.   
   
@@ -40,7 +40,7 @@ o	Written text displaying number of times player has been “seen” by NPC’s
 o	Ability to pause game. This initiate a pause screen that is visible until the game is restarted.  
 o	Winning screen for when player beats level.  
   
-######3. Behavioral Requirements  
+#####3. Behavioral Requirements  
 ######3.1 System Inputs and Outputs  
   
 3.1.1 Inputs  
@@ -67,18 +67,18 @@ Use Case Models
   
    
   
-######4. Quality Requirements  
+#####4. Quality Requirements  
 Consistent Game Play  
   
 Intuitive Design  
   
 Challenging and Interesting  
   
-######6. Fundamental Assumptions  
+#####6. Fundamental Assumptions  
 We assume that there will be no changes to the SDL2 development library. We also assume the user has basic familiarity with either the Windows or Mac OS.   
 Other assumptions are that the user has played a video game before and is familiar enough to infer the basic goals in a maze style sneaking game from limited instruction.  
   
-######7. Expected Changes  
+#####7. Expected Changes  
 We expect:  
 •	The list of features to fluctuate throughout development. These will depend on the difficulty of implementation, time taken to create any relevant art, and time remaining before the project deadline.  
 •	Art to change, with new art being developed and old art being revised.  
@@ -86,7 +86,7 @@ We expect:
 •	There may be addtions of new levels later in the project timeline, or by future developers looking to expand the game.  
 •	Documentation will change as more features are added and redacted, or if future developers continue work after the project deadline.  
   
-######8. Appendices  
+#####8. Appendices  
 ######8.1 Definitions and Acronyms  
 8.1.1 Definitions  
 		  
