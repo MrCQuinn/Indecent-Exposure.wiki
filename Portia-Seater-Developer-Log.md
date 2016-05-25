@@ -22,5 +22,10 @@ Completed main character animation.
 
 5/19: Began work on constructing layout in the Piskel editor from design ideas I had worked on. I create a layout template from which I will be able to build any subsequent layers. The was the brunt of the design work for the walls, as I found it difficult to portray the perspective correctly. The layout I create has a majority of the corners and doorway angles we will need.
 
-5/20-22: Continued work on the level layouts, and experiment with different arrangements from my mock-ups. Begin working on items class for use with potential power-ups and clothing items and run into initial problems with the item displaying.
+5/20-22: Continued work on the level layouts, and experiment with different arrangements from my mock-ups. Begin working on items class for use with potential power-ups and clothing items and run into initial problems with the item displaying. Research game timers implementation.
 
+5/23: Complete level layout and design. Continue work with items class and consult with Charlie about some aspects of the implementation I'm working on.
+      Group Meeting: We meet  to coordinate after the weekend and talk concretely about items that need to be completed. We work communally on the code and seek help with difficulties we've been having.
+
+5/24: Continue work on items class and work with the text class to add a game timer that outputs the seconds elapsed since start of game play and rearrange the text on the window. Figure out issue with item not appearing in game.
+      Group Meeting: More communal work and consultation.
