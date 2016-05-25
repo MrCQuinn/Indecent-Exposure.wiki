@@ -42,6 +42,7 @@ o	Winning screen for when player beats level.
   
 ######3. Behavioral Requirements  
 ######3.1 System Inputs and Outputs  
+  
 3.1.1 Inputs  
 _Space Bar_: Allows user to begin game-play  
 _Q_: Allows user to quit game and close window  
@@ -51,7 +52,7 @@ _Down_: Allows user to move character towards the bottom of the game screen
 _Left_: Allows user to move character towards the left of the game screen  
 _Right_: Allows user to move character towards the right of the game screen  
   
-######3.1.2 Outputs  
+3.1.2 Outputs  
 _Main game screen_: Updates each frame with new status of NPC and main player animation, as well as any collison detection with characters, walls, or items.   
 _Character Movement_: Updated each frame to reflect the user directional input.  
 _Pause Screen_: Appears in place of main game window when game is in a paused state to signify state to user.  
