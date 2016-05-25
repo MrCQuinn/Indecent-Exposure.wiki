@@ -12,6 +12,7 @@ Details about the project such as Risks and Mitigation, and Team Roles
 An overview of the premise of our project and our motivation in creating it  
    
 •	[Software Requirements](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Software-Requirements)  
+Includes use-cases, expected project input and output, and other requirements  
   
 •	[Developer Logs](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Developer-Logs)   
 Individuals development logs  
