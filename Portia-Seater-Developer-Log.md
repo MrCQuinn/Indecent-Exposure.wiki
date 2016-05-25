@@ -27,5 +27,5 @@ Completed main character animation.
 5/23: Complete level layout and design. Continue work with items class and consult with Charlie about some aspects of the implementation I'm working on.
       Group Meeting: We meet  to coordinate after the weekend and talk concretely about items that need to be completed. We work communally on the code and seek help with difficulties we've been having.
 
-5/24: Continue work on items class and work with the text class to add a game timer that outputs the seconds elapsed since start of game play and rearrange the text on the window. Figure out issue with item not appearing in game.
+5/24: Continue work on items class and work with the text class to add a game timer that outputs the seconds elapsed since start of game play and rearrange the text on the window. Figure out issue with item not appearing in game. Also accomplishing progress on much of the documentation.
       Group Meeting: More communal work and consultation.
