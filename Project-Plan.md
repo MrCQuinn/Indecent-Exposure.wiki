@@ -53,7 +53,7 @@ Line of Sight detection present by Monday, May 16th
 
 Final Project to be completed on Friday, May 25th
 
-Please refer to our meeting notes for more information about the process in actuality.
+Please refer to our [Meeting Notes](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Meeting-Notes/) for more information about the process in actuality.
    
 #####8. Resources and References
   
