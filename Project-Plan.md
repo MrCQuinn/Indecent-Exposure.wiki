@@ -1,6 +1,6 @@
 ###Project Plan  
 #####1. Purpose and Audience  
-This document is intended mainly for developers of the Indecent Exposure game. Anyone who is interested in the development of the game may also find this to be an interesting document.
+This document is intended mainly for developers of the Indecent Exposure game. Anyone who is interested in the development of the game may also find this to be an interesting document.   
 The document serves as a way to synthesize the team plans and keep the team on track for the deadline. Team members can review their role and check to make sure we are dealing with risks as we expected to, and if we mispredicted something in our initial planing stages.  
 
 #####2. Team Roles
