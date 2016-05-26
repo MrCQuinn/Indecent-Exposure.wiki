@@ -11,7 +11,7 @@ An overview of the premise of our project and our motivation in creating it
 •	[User Installation Instructions](https://github.com/MrCQuinn/Indecent-Exposure/wiki/User-Installation-Instructions)  
 Installation process and short explanation of game play  
   
-•	[Project Concept](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Project-Concept)  
+•	[Project Plan](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Project-Plan)  
 Details about the project such as Risks and Mitigation, and Team Roles  
    
 •	[Software Requirements](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Software-Requirements)  
