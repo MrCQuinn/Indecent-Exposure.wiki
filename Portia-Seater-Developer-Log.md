@@ -8,11 +8,11 @@
 
 5/11: Group meeting.
 
-5/14: Sketched some more level design ideas adding in details such as power-ups and mapping out potential paths of NPC's.
+5/14: Sketched some more level design ideas adding in details such as power-ups and mapping out potential paths of NPC's. Begun work on documentation.
 
 5/13-15: I spent a lot of time over this weekend deciding on my general character template and then reproducing that for the various NPC's I created. I ran into trouble getting the right and left animations moving in a continuous and smooth walking pattern, particularly when switching from characters with pants to characters with bare legs.
 
-5/16: Begun building levels using the same Piskel editor I used for NPC creation. Created a preliminary small level as a test.
+5/16: Begun building levels using the same Piskel editor I used for NPC creation. Created a preliminary small level as a test. Made updates to some documents.
 
 5/17: Made more progress on main player character, which has taken up much more time because of the need for extra details in body shape and movement (as there are no clothes that give leeway to create a blockier silhouette).
 
@@ -29,3 +29,5 @@ Completed main character animation.
 
 5/24: Continue work on items class and work with the text class to add a game timer that outputs the seconds elapsed since start of game play and rearrange the text on the window. Figure out issue with item not appearing in game. Also accomplishing progress on much of the documentation.
       Group Meeting: More communal work and consultation.
+
+5/25: Worked on getting documentation up to date, including making wiki more intuitive and easy to navigate. Met with Alex to work together and touch base. Continued work on documentation.
