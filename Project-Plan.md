@@ -8,13 +8,13 @@ Team members will consult with others when needed and support will be offered
    
 Role | Team Member | Responsibilities
 --- | --- | ---
-Architect | Charlie Quinn |  
-Main Development | Alex Brandenfels |  
-Main Development | Charlie Quinn |  
-Game Artist | Portia Seater |   
-Tester & Integrater | Alex Brandenfels |  
-Level Design | Portia Seater and all members
-Documentation | All members |  
+Architect | Charlie Quinn | Module, process structures, Software Architecture, Module Interface Specifications   
+Main Development | Alex Brandenfels | Module implementation  
+Main Development | Charlie Quinn | Module implementation  
+Game Artist | Portia Seater | Sprite Creation  
+Tester & Integrater | Alex Brandenfels | Module Tests, Test Plan, Use Cases  
+Level Design | Portia Seater and all members | Layouts, Item and NPC placement
+Documentation | Portia Seater | ConOps, Project Plan, Software Requirements
 
 #####3. Risks and Mitigation
   
