@@ -4,11 +4,11 @@
 #####1. Introduction
 The purpose of our game is to provide light entertainment that will amuse audiences of different ages and experiences. We believe the theme is easily relatable and will garner interest from potential users without much difficulty.  
   
-######1.1 Intended Audience and Purpose  
+#####1.1 Intended Audience and Purpose  
 This game is intended for the current developers and anyone who wishes to continue development in the future.  
 The purpose of the document is to concatenate relevant project information into one main source. Although this document is not large enough to contain all of the details of the project design and specifications, it also serves to indicate where that information can be found.  
   
-######1.2 How to use the document  
+#####1.2 How to use the document  
 This document serves as an overview of the technical specifications of the project. Below is an index of the content.  
   
 1. Introduction and intention of document  
@@ -26,12 +26,12 @@ Game play starts with the user entering their dream world and realizing they are
   
 To see our extended Concept of Operations document, please visit the wiki page. There you will be provided with a more in-depth background behind the project.  
   
-######2.1 System Context  
+#####2.1 System Context  
 This system will be created using the SDL2  cross-platform development library. It is used to create games, video players, and emulators and is available under the zlib license. This will be included in the installation for users, so users will not need to have SDL2 independently installed.  
 The user does not need to create any kind of account to play the game. After first installation there will not be any steps besides running it.  
 The game will be compatible with both the Windows and Mac OS.  
   
-######2.2 System Capabilities  
+#####2.2 System Capabilities  
 •	A splash screen will act as home screen of the game. It will be intiated upon startup.  
 •	In game experience will include:  
 o	Window displaying level layout  
@@ -41,9 +41,9 @@ o	Ability to pause game. This initiate a pause screen that is visible until the 
 o	Winning screen for when player beats level.  
   
 #####3. Behavioral Requirements  
-######3.1 System Inputs and Outputs  
+#####3.1 System Inputs and Outputs  
   
-3.1.1 Inputs  
+#####3.1.1 Inputs  
 _Space Bar_: Allows user to begin game-play  
 _Q_: Allows user to quit game and close window  
 _P_: Allows user to pause game play  
@@ -52,7 +52,7 @@ _Down_: Allows user to move character towards the bottom of the game screen
 _Left_: Allows user to move character towards the left of the game screen  
 _Right_: Allows user to move character towards the right of the game screen  
   
-3.1.2 Outputs  
+#####3.1.2 Outputs  
 _Main game screen_: Updates each frame with new status of NPC and main player animation, as well as any collison detection with characters, walls, or items.   
 _Character Movement_: Updated each frame to reflect the user directional input.  
 _Pause Screen_: Appears in place of main game window when game is in a paused state to signify state to user.  
@@ -60,7 +60,7 @@ _Winning Screen_: Appears in place of main game window when user has beaten the 
 _Game time_: Appears in upper corner of main game window and is refreshed each frame to reflect the total game play time for that level.  
 _Times Seen_: Appears in upper corner of main game window and is refreshed each frame to reflect the total number of times the player has been “seen” so far in current game play.  
   
-######3.2 Detailed Output Behavior  
+#####3.2 Detailed Output Behavior  
 ######3.2.1 Use Case: Launch Game Executable
 •	Actors: User   
   
@@ -149,7 +149,7 @@ None.
 •	Post Conditions: Character is once more at the start of the level map. User is frustrated and challenged to try again.  
   
   
-3.2.4 Use Case: Item Pickup  
+######3.2.4 Use Case: Item Pickup  
 •	Actors: User  
   
 •	Preconditions: User has entered game play successfully and has moved to a section of the level that has an item.  
@@ -178,7 +178,7 @@ o	Alternative Flows:
 •	Post Conditions: Character sprite has changed, or character is granted temporarily elavated abilities.  
   
   
-3.2.4 Use Case: End of Level  
+######3.2.4 Use Case: End of Level  
 •	Actors: User  
   
 •	Preconditions: User has entered game play successfully and has moved through the level in its entirety.  
@@ -209,6 +209,30 @@ o	Alternative Flows:
 •	Exceptions: User clicks the ‘close’ title bar button and the game exits.  
 •	Post Conditions: The player has either advanced to the next level, or quit the game.  
   
+######3.2.5 Use Case: Pause Game
+•	Actors: User  
+  
+•	Preconditions: User has entered game play and wishes to stop the game temporarily.  
+  
+•	Triggers: User presses the ‘p’ key.  
+  
+•	Flow of Events:  
+  
+o	Basic Flow:   
+1.  User presses the ‘p’ key.  
+2.  The level screen is replaced by the pause menu.  
+3.  User read the options available.  
+4.  User presses the ‘r’ key.  
+5.  Game play resumes.  
+  
+o	Alternative Flows:  
+(Steps 1 through 3 executed)  
+6. User presses the ‘q’ key to quit the game.  
+7. The game window is closed.  
+  
+•	Exceptions: User clicks the ‘close’ title bar button and the game exits.  
+•	Post Conditions: The player has either successfully paused and the resumed game play, or has exited the game.  
+  
    
 #####4. Quality Requirements  
 Consistent Game Play  
@@ -230,8 +254,8 @@ We expect:
 •	Documentation will change as more features are added and redacted, or if future developers continue work after the project deadline.  
   
 #####8. Appendices  
-######8.1 Definitions and Acronyms  
-8.1.1 Definitions  
+#####8.1 Definitions and Acronyms  
+#####8.1.1 Definitions  
 		  
 		Sprite: A two-dimensional independent object that represents things like an item or person  
 
@@ -248,7 +272,7 @@ We expect:
                 freely, subject to the following restrictions:"   
                 To avoid redundancy, restrictions can be viewed on the linked site.
 
-8.1.2 Acronyms  
+#####8.1.2 Acronyms  
   
 		SDL2: Simple DirectMedia Layer, version 2  
 		NPC: Non Player Character  
