@@ -235,11 +235,21 @@ o	Alternative Flows:
   
    
 #####4. Quality Requirements  
-Consistent Game Play  
   
-Intuitive Design  
+Consistent Game Play:  
+Character must move smoothly and in direct accordance to the user input.  
+NPCs must move consistently throughout game level without undefined behaviour, such as random stops or walking through walls.
+Both sight and collision detection must be accurate, and detect the main character sprite when in defined vicinity. Must not detect through walls.
   
-Challenging and Interesting  
+Intuitive Design:  
+Game is easy to install and run.
+Movement commands are easy to understand and responsive.
+Command keys are few enough to remember without difficulty, but self-explanatory as well.  
+  
+Challenging and Interesting:  
+Users must try multiple times to beat any given level.
+The sprites and level design are visually enjoyable.
+Users find the theme of the game humorous.
   
 #####6. Fundamental Assumptions  
 We assume that there will be no changes to the SDL2 development library. We also assume the user has basic familiarity with either the Windows or Mac OS.   
