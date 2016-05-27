@@ -57,13 +57,13 @@ Final Project to be completed on Friday, May 25th
 
 Please refer to our [Meeting Notes](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Meeting-Notes/) and [Developer Logs](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Developer-Logs/) for more information about the process in actuality.
    
-#####8. Resources and References
+#####8. References and Resources  
+  
+[Lazy Foo’ Productions](http://lazyfoo.net/tutorials/SDL/)  
   
 [Piskel](http://www.piskelapp.com/)  
   
-[Photoshop](http://www.adobe.com/products/photoshop.html)  
-  
-[Lazy Foo’ Productions](http://lazyfoo.net/tutorials/SDL/)  
+[Photoshop](http://www.adobe.com/products/photoshop.html)   
   
 [Xcode](https://developer.apple.com/xcode/)  
   
