@@ -61,12 +61,155 @@ _Game time_: Appears in upper corner of main game window and is refreshed each f
 _Times Seen_: Appears in upper corner of main game window and is refreshed each frame to reflect the total number of times the player has been “seen” so far in current game play.  
   
 ######3.2 Detailed Output Behavior  
-Use Case Models  
+######3.2.1 Use Case: Launch Game Executable
+•	Actors: User   
+  
+•	Preconditions: User has downloaded game and has a keyboard available.  
+  
+•	Triggers: User has just opened the game, which then runs.  
+  
+•	Flow of Events:  
+  
+o	Basic Flow:   
+1.	Game opens to first splash screen.  
+2.	User reads text on screen.  
+3.	User presses the ‘Spacebar’ to continue to game.  
+4.	The instructions splash screen is displayed.  
+5.	User reads the instructions.  
+6.	User presses the ‘s’ key to continue.  
+7.	Game play begins.  
+  
+o	Alternative Flows:  
+(Steps 1 and 2 executed)  
+3.   User presses the ‘esc’ key to quit.  
+4.   Window closes and the game exits. 
+  
+•	Exceptions: User clicks the ‘close’ title bar button and the game exits.  
+  
+•	Post Conditions: Game play has begun, or the window has been closed.  
+  
+  
+######3.2.2 Use Case: Game Play Begins
+•	Actors: User   
+   
+•	Preconditions: User has run game and has just moved past the opening splash screens into game play.  
+  
+•	Triggers: User has just hit the ‘s’ key to start the game.  
+  
+•	Flow of Events:  
+  
+o	Basic Flow:   
+1.	User observes the layout of the level.  
+2.	User sees the NPC’s moving and observes their paths  
+3.	User presses the up arrow key  
+4.	The character sprite moves up towards the top of the window  
+  
+o	Alternative Flows:  
+(Steps 1 and 2 executed)  
+3.   User presses the up arrow key  
+4.   The character sprite moves up towards the top of the window  
+  
+(Steps 1 and 2 executed)  
+3.   User presses the down arrow key  
+4.   The character sprite moves down towards the bottom of the window  
+  
+(Steps 1 and 2 executed)  
+3.   User presses the right arrow key  
+4.   The character sprite moves towards the right of the window  
+  
+(Steps 1 and 2 executed)  
+3.   User presses the up arrow key  
+4.   The character sprite moves towards the left of the window  
+  
+•	Exceptions:   
+o	User chooses not to press any arrow keys. Character sprite does not move.  
+o	User presses keys besides the arrow keys. Character sprite does not move.  
+  
+•	Post Conditions: The user has moved the main naked character sprite either up, down, left, or right.  
+  
+  
+######3.2.3 Use Case: Main Character is Seen  
+•	Actors: User  
+   
+•	Preconditions: User has entered game play successfully and has made at least minimal movement.  
+  
+•	Triggers: Main character sprite is seen from an NPC detecting it via the line of sight algorithm.  
+  
+•	Flow of Events:  
+  
+o	Basic Flow:   
+1.   Character intercepts a NPC’s line of site.  
+2.   Character sprite is moved back to start of level map.  
+  
+o	Alternative Flows:  
+None.  
+  
+•	Exceptions: If the character is on the other side of a wall from the NPC, the line of sight detection will not detect them.  
+  
+•	Post Conditions: Character is once more at the start of the level map. User is frustrated and challenged to try again.  
+  
+  
+3.2.4 Use Case: Item Pickup  
+•	Actors: User  
+  
+•	Preconditions: User has entered game play successfully and has moved to a section of the level that has an item.  
+  
+•	Triggers: Main character moves towards item.  
+   
+•	Flow of Events:  
+
+o	Basic Flow:   
+1.   User presses the appropriate arrow keys to navigate character towards item.  
+2.   Character collides with item.  
+3.   Collision is detected.  
+4.   Item sprite no longer appears on game screen.  
+  
+o	Alternative Flows:  
+(Steps 1 through 4 executed)  
+5. Item was a clothing item.  
+6. Character sprite is redrawn wearing clothing item.  
+  
+(Steps 1 through 4 executed)  
+5. Item was a bonus item.  
+6. Character gains the given bonus for a limited number of seconds.  
+7. Gameplay returns to normal.  
+  
+•	Exceptions: Item is final item at end of level. Enter ‘End of Level’ use case.  
+•	Post Conditions: Character sprite has changed, or character is granted temporarily elavated abilities.  
+  
+  
+3.2.4 Use Case: End of Level  
+•	Actors: User  
+  
+•	Preconditions: User has entered game play successfully and has moved through the level in its entirety.  
+  
+•	Triggers: Main character collides with final clothing item in fornt of exit door.  
+  
+•	Flow of Events:  
+  
+o	Basic Flow:  
+1.  User presses the appropriate arrow keys to navigate character towards item.  
+2.   Character collides with item.  
+3.   Collision is detected.  
+4.   Splash screen appears.  
+5.   User congratulates themselves.   
+6.   User presses the ‘c’ key to continue to the next level.  
+7.   The next level replaces the splash screen in the window.  
+  
+o	Alternative Flows:  
+(Steps 1 through 5 executed)  
+6. User presses the ‘q’ key to quit the game.  
+7. The game window is closed.  
+  
+(Steps 1 through 5 executed)  
+6. The user has beaten all levels.  
+7. User presses the ‘q’ key to quit the game.  
+8. The game window is closed.  
+  
+•	Exceptions: User clicks the ‘close’ title bar button and the game exits.  
+•	Post Conditions: The player has either advanced to the next level, or quit the game.  
   
    
-  
-   
-  
 #####4. Quality Requirements  
 Consistent Game Play  
   
