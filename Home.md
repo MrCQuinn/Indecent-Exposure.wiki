@@ -18,6 +18,7 @@ Details about the project such as Risks and Mitigation, and Team Roles
 Includes use-cases, expected project input and output, and other requirements  
   
 •	[Automated Testing](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Automated-testing)  
+Instructions on running the automated tests
   
 •	[Developer Logs](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Developer-Logs)   
 Individuals development logs  
