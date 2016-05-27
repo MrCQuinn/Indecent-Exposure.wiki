@@ -17,6 +17,9 @@ Details about the project such as Risks and Mitigation, and Team Roles
 •	[Software Requirements](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Software-Requirements)  
 Includes use-cases, expected project input and output, and other requirements  
   
+•	[Software Architecture](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Software-Architecture)
+Details on the software design
+  
 •	[Automated Testing](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Automated-testing)  
 Instructions on running the automated tests
   
