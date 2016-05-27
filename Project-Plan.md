@@ -13,7 +13,7 @@ Main Development | Alex Brandenfels | Module implementation
 Main Development | Charlie Quinn | Module implementation  
 Game Artist | Portia Seater | Sprite Creation  
 Tester & Integrater | Alex Brandenfels | Module Tests, Test Plan, Use Cases  
-Level Design | Portia Seater and all members | Layouts, Item and NPC placement
+Features Implementation | Portia Seater | Items, Layouts
 Documentation | Portia Seater | ConOps, Project Plan, Software Requirements
 
 #####3. Risks and Mitigation
