@@ -15,3 +15,7 @@
 5/24: Group meeting: Replaced some bad algorithms with not-bad algorithms, bounced ideas off each other
 
 5/25: Portia and I met and worked on stuff in the same room. I added some new features, replaced more algorithms with better ones
+
+5/26: The team met and worked on stuff most of the day.
+
+5/27: We met and worked on stuff most of the day.
