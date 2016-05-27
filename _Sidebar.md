@@ -3,6 +3,7 @@
 [User Installation Instructions](https://github.com/MrCQuinn/Indecent-Exposure/wiki/User-Installation-Instructions)   
 [Project Plan](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Project-Plan)  
 [Software Requirements](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Software-Requirements)  
+[Software Architecture](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Software-Architecture)  
 [Automated Testing](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Automated-testing)  
 [Developer Logs](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Developer-Logs)   
     * [Charlie Quinn](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Charlie-Quinn-Developer-Log)   
