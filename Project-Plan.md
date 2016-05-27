@@ -59,8 +59,13 @@ Please refer to our [Meeting Notes](https://github.com/MrCQuinn/Indecent-Exposur
    
 #####8. Resources and References
   
-Piskel  
-Photoshop  
-Lazy Foo’ Productions  
-Xcode  
-Microsoft Visual Studios  
+[Piskel](http://www.piskelapp.com/)  
+  
+[Photoshop](http://www.adobe.com/products/photoshop.html)  
+  
+[Lazy Foo’ Productions](http://lazyfoo.net/tutorials/SDL/)  
+  
+[Xcode](https://developer.apple.com/xcode/)  
+  
+[Microsoft Visual Studios](https://www.visualstudio.com/en-us/visual-studio-homepage-vs.aspx)  
+  
