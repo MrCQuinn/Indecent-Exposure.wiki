@@ -41,6 +41,8 @@ GitHub will be used to handle synchronizaiton and integration between team membe
 Development of this game will be done using the SDL2 development library. The user will be able to launch the game executable and play and pause the game.  
 During early brainstorming and development, the team drew from their own gaming experience and from additional research on common game development practices and themes.   
   
+For a more technical description of the project, please visit our [Software Requirements](https://github.com/MrCQuinn/Indecent-Exposure/wiki/Software-Requirements/) document.  
+  
 #####7. Milestones
   
 Successfully displaying main game window by Monday, May 9th
