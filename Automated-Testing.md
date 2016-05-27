@@ -5,3 +5,5 @@ Things currently checked in the automated test:
 * Whether lines are determined to be in the correct octant
 * Whether line of sight works
 * Whether collision detection works
+
+If a test fails, it will say what result was unexpected, and print something like "X TEST FAILED!!!". Otherwise it will say the test succeeded.
