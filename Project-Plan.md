@@ -65,6 +65,8 @@ Please refer to our [Meeting Notes](https://github.com/MrCQuinn/Indecent-Exposur
   
 [Photoshop](http://www.adobe.com/products/photoshop.html)   
   
+[GIMP](https://www.gimp.org/)  
+  
 [Xcode](https://developer.apple.com/xcode/)  
   
 [Microsoft Visual Studios](https://www.visualstudio.com/en-us/visual-studio-homepage-vs.aspx)  
