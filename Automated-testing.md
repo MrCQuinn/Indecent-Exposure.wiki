@@ -4,3 +4,4 @@ Things currently checked in the automated test:
 * Whether angles are measured correctly
 * Whether lines are determined to be in the correct octant
 * Whether line of sight works
+* Whether collision detection works
