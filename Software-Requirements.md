@@ -234,7 +234,7 @@ o	Alternative Flows:
 •	Post Conditions: The player has either successfully paused and the resumed game play, or has exited the game.  
   
 #####3.3 Level Design Draft  
-![](https://github.com/MrCQuinn/Indecent-Exposure/blob/master/HardCopyDocuments/LevelDesign.pdf)  
+![](https://github.com/MrCQuinn/Indecent-Exposure/blob/master/HardCopyDocuments/LevelDesignimg.png)  
   
 #####4. Quality Requirements  
   
