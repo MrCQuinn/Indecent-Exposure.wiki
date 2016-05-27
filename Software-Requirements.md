@@ -237,13 +237,16 @@ We expect:
 
         Isometric: A method of visually representing three-dimensional objects in two-dimensions.  
 
-		Frame: An image that is temporarily displayed in the game window, and is updated at least 24 times per 
+		Frame: An image that is temporarily displayed in the game window,  
+                 and is updated at least 24 times per   
                  second, usually more  with current technology.  
 
 		zlib license: Quoted from http://www.gzip.org/zlib/zlib_license.html:  
-        	"This software is provided 'as-is', without any express or implied warranty. Permission is granted to anyone 
-                to use this software for any purpose, including commercial applications, and to alter it and redistribute it 
-                freely, subject to the following restrictions:" To avoid redundancy, these can be viewed on the linked site.
+        	   "This software is provided 'as-is', without any express or implied warranty.  
+                Permission is granted to anyone to use this software for any purpose,   
+                including commercial applications, and to alter it and redistribute it 
+                freely, subject to the following restrictions:"   
+                To avoid redundancy, restrictions can be viewed on the linked site.
 
 8.1.2 Acronyms  
   
