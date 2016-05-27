@@ -31,3 +31,5 @@ Completed main character animation.
       Group Meeting: More communal work and consultation.
 
 5/25: Worked on getting documentation up to date, including making wiki more intuitive and easy to navigate. Met with Alex to work together and touch base. Continued work on documentation.
+
+5/26: Got together for a group meeting and work session. Continued working on some documentation and created extra art bits and pieces that we were missing. Drew the second level layout using Piskel.
