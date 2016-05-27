@@ -1,6 +1,6 @@
 ###Meeting Notes
 
-####Meeting:   
+####Meeting 5/3:   
 Discussion of necessary NPC’s that need to be designed, created, and animated.   
 Other art must also be created for level design and layout.   
 Will this take place indoors, outdoors, or both?  
@@ -22,7 +22,7 @@ Continued onto level sketching and talk of how to make the game a challenge with
 A chunk of time here is spent discussing what angle of perspective to design the game from, and whethor it would be feasible to implement an isometric layout.  
 
 
-####Meeting:
+####Meeting 5/11:
 Discussion of art that we still need. We realize we will need different versions of the main nude character for each level if we decide to put a clothing token at the end of each level. On the subsequent level he will need to be wearing that item.   Should be easy to just add color and create versions of the same character sprite.  
 Wall design still needs work, the angles are not coming together. Discussion and further sketching.  
 General talk about level design and testing.  
@@ -30,7 +30,7 @@ Possibility of adding a timer as a feature. Could use to keep track of time limi
 Timer could also be used to find high scores for fastest time completed. Having the timer show while game is running will add another aspect of pressure for the user.  
 
 
-####Meeting:  
+####Meeting 5/18:  
 Discussion items to bring up: adding game states, timer, wiki, player detection.  
 Begun meeting with discussion of grading criteria as explained in class that day:  
 Need to add in developer logs now if they’re only in your local saves. Same for all documentation.  
@@ -83,5 +83,5 @@ o	Need comments that provide easy code navigation
 Concluded meeting with communal work time.  
 	
 
-####Meeting:  
+####Meeting 5/23:  
 Begun with updates. Meeting generally dedicated to work time and discussion of items previously mentioned.   
