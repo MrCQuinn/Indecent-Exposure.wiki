@@ -233,7 +233,9 @@ o	Alternative Flows:
 •	Exceptions: User clicks the ‘close’ title bar button and the game exits.  
 •	Post Conditions: The player has either successfully paused and the resumed game play, or has exited the game.  
   
-   
+#####3.3 Level Design Draft  
+![](https://github.com/MrCQuinn/Indecent-Exposure/blob/master/HardCopyDocuments/LevelDesign.pdf)  
+  
 #####4. Quality Requirements  
   
 Consistent Game Play:  
