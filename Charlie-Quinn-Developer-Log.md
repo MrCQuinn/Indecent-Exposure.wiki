@@ -18,4 +18,7 @@ Charlie Quinn Developer Log
 
 5/24/16 - Fixed a bunch of memory leaks that were giving me trouble, and began implementing Portia's design for a level. Added piecewise drawing to continue using draw logic. 
 
+5/26/16 - Met with the group and worked on several features.
+
+5/27/16 - Met with the group and worked on several features.
 
