@@ -33,3 +33,5 @@ Completed main character animation.
 5/25: Worked on getting documentation up to date, including making wiki more intuitive and easy to navigate. Met with Alex to work together and touch base. Continued work on documentation.
 
 5/26: Got together for a group meeting and work session. Continued working on some documentation and created extra art bits and pieces that we were missing. Drew the second level layout using Piskel.
+  
+5/27: Worked on completing a few small items of documentation. Created a pause screen and edited the clothing item art to make it more visible. Added in NPC's on the second level and ran through the whole game to test it is functional and beatable. Tidied repo to be have more intuitive navigation. Added the pause screen into the game and extended the key options.
