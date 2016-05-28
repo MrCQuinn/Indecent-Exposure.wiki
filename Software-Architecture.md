@@ -46,7 +46,7 @@ There are different libraries for Mac and PC computers so this header file allow
 The Point class is used when we need to return two ints, as C/C++ doesn't let you do multiple return values. The Point source file also contains an implementation of the Bresenham line algorithm as an iterator that returns a series of Points.
 
 **Walls**
-The Environment class contains a two-dimensional array of boolean values, representing whether each pixel is part of a wall. Wall pixels are true, and non-wall pixels are false. This array is used in the collision detection and line of sight algorithms. Note that the array is separate from the actual displaying of the walls.
+The Environment class contains a two-dimensional array of boolean values, representing whether each pixel is part of a wall. Wall pixels are true, and non-wall pixels are false. This array is used in the collision detection and line of sight algorithms. Note that the array is not used in the actual displaying of the walls.
 
 **Line of sight**
 Every NPC checks if the player is within 45 degrees to either side of the direction they are facing. If so, it checks if the player is less than 512 pixels away from the NPC. If so, it uses the Bresenham line algorithm to "draw" a line to the player, checking every pixel to see if there's a wall in the way. If the line doesn't hit a wall before it hits the player, the player is detected.
