@@ -45,7 +45,7 @@ There are different libraries for Mac and PC computers so this header file allow
 **Point**
 The Point class is used when we need to return two ints, as C/C++ doesn't let you do multiple return values. The Point source file also contains an implementation of the Bresenham line algorithm as an iterator that returns a series of Points.
 
-**Walls*
+**Walls**
 The Environment class contains a two-dimensional array of boolean values, representing whether each pixel is part of a wall. Wall pixels are true, and non-wall pixels are false. This array is used in the collision detection and line of sight algorithms. Note that the array is separate from the actual displaying of the walls.
 
 **Line of sight**
